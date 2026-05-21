@@ -1,0 +1,66 @@
+{
+  "photography": [
+    { "file": "assets/photography/photo1.jpg", "caption": "Shot 01" },
+    { "file": "assets/photography/photo2.jpg", "caption": "Shot 02" },
+    { "file": "assets/photography/photo3.jpg", "caption": "Shot 03" },
+    { "file": "assets/photography/photo4.jpg", "caption": "Shot 04" },
+    { "file": "assets/photography/photo5.jpg", "caption": "Shot 05" },
+    { "file": "assets/photography/photo6.jpg", "caption": "Shot 06" },
+    { "file": "assets/photography/photo7.jpg", "caption": "Shot 07" },
+    { "file": "assets/photography/photo8.jpg", "caption": "Shot 08" }
+  ],
+  "cinematography": [
+    { "file": "assets/cinematography/frame1.jpg", "caption": "Opening Shot" },
+    { "file": "assets/cinematography/frame2.jpg", "caption": "Golden Hour" },
+    { "file": "assets/cinematography/frame3.jpg", "caption": "Urban Decay" },
+    { "file": "assets/cinematography/clip1.mp4",  "caption": "Short Film" }
+  ],
+  "threed": [
+    { "file": "assets/3d/render1.jpg", "caption": "3D Render 01" },
+    { "file": "assets/3d/render2.jpg", "caption": "3D Render 02" },
+    { "file": "assets/3d/render3.jpg", "caption": "3D Render 03" },
+    { "file": "assets/3d/render4.jpg", "caption": "3D Render 04" },
+    { "file": "assets/3d/render5.jpg", "caption": "3D Render 05" },
+    { "file": "assets/3d/render6.jpg", "caption": "3D Render 06" }
+  ],
+  "illustrations": [
+    { "file": "assets/illustrations/illus1.jpg", "caption": "Illustration 01" },
+    { "file": "assets/illustrations/illus2.jpg", "caption": "Illustration 02" },
+    { "file": "assets/illustrations/illus3.jpg", "caption": "Illustration 03" },
+    { "file": "assets/illustrations/illus4.jpg", "caption": "Illustration 04" },
+    { "file": "assets/illustrations/illus5.jpg", "caption": "Illustration 05" },
+    { "file": "assets/illustrations/illus6.jpg", "caption": "Illustration 06" },
+    { "file": "assets/illustrations/illus7.jpg", "caption": "Illustration 07" },
+    { "file": "assets/illustrations/illus8.jpg", "caption": "Illustration 08" }
+  ],
+  "uiux": [
+    {
+      "file": "assets/uiux/ui1.jpg",
+      "title": "App Overhaul",
+      "description": "Complete UI redesign with motion principles and dark-first design language.",
+      "caption": "UI Sample 01"
+    },
+    {
+      "file": "assets/uiux/ui2.jpg",
+      "title": "Anaplan Analytics Dashboard",
+      "description": "Motion-driven analytics overhaul. Redesigned hierarchy for 40% faster comprehension.",
+      "caption": "UI Sample 02"
+    },
+    {
+      "file": "assets/uiux/ui3.jpg",
+      "title": "Entropik Visual Identity",
+      "description": "Complete visual identity refresh across all digital touchpoints.",
+      "caption": "UI Sample 03"
+    }
+  ],
+  "contact": {
+    "email": "your@email.com",
+    "socials": {
+      "instagram": "https://instagram.com/YOUR_HANDLE",
+      "behance":   "https://behance.net/YOUR_HANDLE",
+      "linkedin":  "https://linkedin.com/in/YOUR_HANDLE",
+      "artstation": "https://artstation.com/YOUR_HANDLE",
+      "github":    "https://github.com/YOUR_USERNAME"
+    }
+  }
+}
